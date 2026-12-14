@@ -1,0 +1,28 @@
+[project]
+name = "dex-writing"
+version = "0.1.0"
+description = "Measured handwriting replay in MuJoCo"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco>=4.1.0",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "scipy>=1.18.1",
+    "trimesh>=5.2.5",
+]
+
+[project.scripts]
+dex-writing = "dex_writing.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]

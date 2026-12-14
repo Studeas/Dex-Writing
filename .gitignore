@@ -1,0 +1,31 @@
+.DS_Store
+/assets/
+/human_videos/
+/runs/
+/.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+/.cache/
+/human-writing.MOV
+/.env
+/.env.*
+/dist/
+/build/
+
+# Local recordings and movies
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.m4v
+*.webm
+*.mkv
+*.avi
+
+# Only the two recordings and the finished film belong in the public tree.
+/examples/*
+!/examples/README.md
+!/examples/preview.jpg
+!/examples/shuxie.mov
+!/examples/feel-good.mov
+!/examples/demo.mp4
